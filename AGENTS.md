@@ -7,7 +7,7 @@ the context needed to work reliably in this repository.
 
 Remittance cost transparency. Data: live FX rates, World Bank benchmark.
 
-**Live app:** https://remitlens.streamlit.app  
+**Live app:** https://tumapesa.streamlit.app  
 **Portfolio:** https://gabrielmahia.github.io
 
 ## Structure
